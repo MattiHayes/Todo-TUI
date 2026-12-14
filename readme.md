@@ -1,4 +1,4 @@
-# Terminal To Do
+# To Do TUI
 
 A todo list is a basic project but the main point of the project is the TUI.
 
